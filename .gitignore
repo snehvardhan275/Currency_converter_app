@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Old microservices (not needed)
+Currency_converter_app/microservices/
+Currency_converter_app/docker-compose*.yml
+Currency_converter_app/kubernetes*.yml
+Currency_converter_app/monitoring.yml
+Currency_converter_app/prometheus.yml
+All_docker_kub_mic_files/
